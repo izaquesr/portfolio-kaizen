@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kaizen S.R — Portfólio & Planos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet"/>
+
+
+</head>
+<body>
+
+<!-- ======================================================
+     HEADER
+======================================================= -->
+<header id="site-header">
+  <!-- ► Troque src="logo.png" pelo caminho do seu arquivo PNG ◄ -->
+  <a href="#" class="logo-link" aria-label="Kaizen S.R">
+    <img
+      src="./20260527_165620 (1).png"
+      alt="KSR"
+      class="logo-img"
+      onerror="this.style.display='none'; document.getElementById('logo-text').style.display='block';"
+    />
+   
+  </a>
+
+  <nav class="desk-nav" aria-label="Navegação principal">
+    <a href="#portfolio">Portfólio</a>
+    <a href="#plans">Planos</a>
+    <a href="#cta">Contato</a>
+  </nav>
+
+  <!-- ► Troque o número do WhatsApp ◄ -->
+  <a href="https://wa.me/5511XXXXXXXXX?text=Olá,%20quero%20um%20orçamento!" target="_blank" rel="noopener" class="btn-cta hdr-cta">
+    Pedir Orçamento
+  </a>
+
+  <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- Mobile drawer -->
+<nav id="mob-nav" aria-hidden="true" aria-label="Menu mobile">
+  <a href="#portfolio" class="mob-close">Portfólio</a>
+  <a href="#plans"     class="mob-close">Planos</a>
+  <a href="#cta"       class="mob-close">Contato</a>
+  <a href="https://wa.me/5511XXXXXXXXX?text=Olá,%20quero%20um%20orçamento!"
+     target="_blank" rel="noopener" class="btn-cta mob-close" style="text-align:center">
+    Pedir Orçamento
+  </a>
+</nav>
+
+<main>
+
+<!-- ======================================================
+     PORTFOLIO
+======================================================= -->
+<section id="portfolio">
+  <div class="wrap">
+
+    <div class="reveal">
+      <div class="eyebrow">Kaizen S.R — Portfólio</div>
+      <h2 class="sec-title">Sites que <span class="ac">convertem</span></h2>
+      <p class="sec-sub">Cada projeto entregue com identidade visual única, performance e foco em gerar resultado real para o negócio.</p>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <!-- ► Card 1 — substitua href pelo link real ◄ -->
+      <a href="https://LINK-AURUM.com" target="_blank" rel="noopener"
+         class="proj-card reveal d1" aria-label="Abrir site AURUM Clothing">
+        <div class="proj-thumb t1">
+          <div class="thumb-label">AURUM</div>
+          <div class="thumb-overlay"><span>Ver Site ↗</span></div>
+        </div>
+        <div class="proj-info">
+          <p class="proj-tag">Moda & Lifestyle</p>
+          <h3 class="proj-name">AURUM Clothing</h3>
+          <p class="proj-desc">E-commerce premium com identidade gold/black, catálogo de produtos e checkout via WhatsApp.</p>
+          <span class="proj-link">Ver projeto
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7M17 7H7M17 7v10"/>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <!-- ► Card 2 ◄ -->
+      <a href="https://LINK-BRUGUNI.com" target="_blank" rel="noopener"
+         class="proj-card reveal d2" aria-label="Abrir site Bruguni II Pizzaria">
+        <div class="proj-thumb t2">
+          <div class="thumb-label">PIZZA</div>
+          <div class="thumb-overlay"><span>Ver Site ↗</span></div>
+        </div>
+        <div class="proj-info">
+          <p class="proj-tag">Restaurante</p>
+          <h3 class="proj-name">Bruguni II Pizzaria</h3>
+          <p class="proj-desc">Cardápio digital com seleção de bordas, fotos reais dos produtos e pedidos via WhatsApp.</p>
+          <span class="proj-link">Ver projeto
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7M17 7H7M17 7v10"/>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <!-- ► Card 3 ◄ -->
+      <a href="https://LINK-NOXE.com" target="_blank" rel="noopener"
+         class="proj-card reveal d3" aria-label="Abrir site NOXE Fashion Store">
+        <div class="proj-thumb t3">
+          <div class="thumb-label">NOXE</div>
+          <div class="thumb-overlay"><span>Ver Site ↗</span></div>
+        </div>
+        <div class="proj-info">
+          <p class="proj-tag">Moda</p>
+          <h3 class="proj-name">NOXE Fashion Store</h3>
+          <p class="proj-desc">Loja de roupas em React + Vite com carrinho, painel admin e integração WhatsApp.</p>
+          <span class="proj-link">Ver projeto
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7M17 7H7M17 7v10"/>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <!-- ► Card 4 ◄ -->
+      <a href="https://LINK-MUSICS.com" target="_blank" rel="noopener"
+         class="proj-card reveal d1" aria-label="Abrir site MusicsAndrade">
+        <div class="proj-thumb t4">
+          <div class="thumb-label">MUSIC</div>
+          <div class="thumb-overlay"><span>Ver Site ↗</span></div>
+        </div>
+        <div class="proj-info">
+          <p class="proj-tag">Educação</p>
+          <h3 class="proj-name">MusicsAndrade</h3>
+          <p class="proj-desc">Site para escola de música em SP com identidade dark/gold e seção de cursos e contato.</p>
+          <span class="proj-link">Ver projeto
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7M17 7H7M17 7v10"/>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <!-- ► Card 5 ◄ -->
+      <a href="https://izaquesr.github.io" target="_blank" rel="noopener"
+         class="proj-card reveal d2" aria-label="Abrir site Kaizen S.R">
+        <div class="proj-thumb t5">
+          <div class="thumb-label">KSR</div>
+          <div class="thumb-overlay"><span>Ver Site ↗</span></div>
+        </div>
+        <div class="proj-info">
+          <p class="proj-tag">Agência Digital</p>
+          <h3 class="proj-name">Kaizen S.R</h3>
+          <p class="proj-desc">Site da agência com carrossel de serviços, portfólio e fluxo de orçamento via WhatsApp.</p>
+          <span class="proj-link">Ver projeto
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7M17 7H7M17 7v10"/>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <!-- ► Card 6 — placeholder para próximo projeto ◄ -->
+      <a href="#cta" class="proj-card reveal d3" aria-label="Solicitar novo projeto">
+        <div class="proj-thumb t6">
+          <div class="thumb-label">+</div>
+          <div class="thumb-overlay"><span>Saiba mais ✦</span></div>
+        </div>
+        <div class="proj-info">
+          <p class="proj-tag">Em breve</p>
+          <h3 class="proj-name">Seu negócio aqui</h3>
+          <p class="proj-desc">Quer um site profissional para a sua marca? Entre em contato e receba um orçamento rápido.</p>
+          <span class="proj-link">Pedir orçamento
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7M17 7H7M17 7v10"/>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+    </div><!-- /portfolio-grid -->
+  </div><!-- /wrap -->
+</section>
+
+<!-- ======================================================
+     PLANS
+======================================================= -->
+<section id="plans">
+  <div class="wrap">
+
+    <div class="reveal">
+      <div class="eyebrow">Planos de Conteúdo</div>
+      <h2 class="sec-title">Gestão que <span class="ac">gera resultado</span></h2>
+      <p class="sec-sub">Conteúdo estratégico para o Instagram do seu negócio crescer de forma consistente e profissional.</p>
+    </div>
+
+    <!-- Arrow controls (visible only on tablet/mobile via CSS) -->
+    <div class="carousel-ui">
+      <div class="carousel-arrows">
+        <button class="c-btn" id="c-prev" aria-label="Plano anterior">&#8592;</button>
+        <button class="c-btn" id="c-next" aria-label="Próximo plano">&#8594;</button>
+      </div>
+    </div>
+
+    <!-- Plans — grid on desktop, carousel on mobile -->
+    <div class="plans-container reveal" id="plans-container">
+
+      <!-- ── PLANO START ── -->
+      <div class="plan-card">
+        <div class="plan-badge">🥉</div>
+        <p class="plan-level">Plano Inicial</p>
+        <h3 class="plan-name">Kaizen <em>Start</em></h3>
+        <p class="plan-desc">Ideal para negócios que querem começar a aparecer melhor no Instagram.</p>
+
+        <p class="plan-lbl inc">✦ Inclui</p>
+        <ul class="plan-features">
+          <li><span class="fi">✦</span> 1 visita presencial por mês</li>
+          <li><span class="fi">✦</span> Planejamento básico de conteúdo</li>
+          <li><span class="fi">✦</span> 8 conteúdos mensais (posts ou reels)</li>
+          <li><span class="fi">✦</span> Organização da bio</li>
+          <li><span class="fi">✦</span> Ajuste dos destaques</li>
+          <li><span class="fi">✦</span> Calendário de postagens</li>
+          <li><span class="fi">✦</span> Suporte via WhatsApp</li>
+        </ul>
+
+        <p class="plan-lbl exc">✗ Não inclui</p>
+        <ul class="plan-features">
+          <li><span class="fx">–</span> Tráfego pago</li>
+          <li><span class="fx">–</span> Resposta de mensagens</li>
+          <li><span class="fx">–</span> Cobertura de eventos</li>
+        </ul>
+
+        <div class="plan-cta-btn">
+          <a href="https://wa.me/5511XXXXXXXXX?text=Olá,%20tenho%20interesse%20no%20Plano%20Kaizen%20Start!"
+             target="_blank" rel="noopener">Quero esse plano</a>
+        </div>
+      </div>
+
+      <!-- ── PLANO PRO (featured) ── -->
+      <div class="plan-card featured">
+        <div class="plan-badge">🥈</div>
+        <p class="plan-level">Mais Popular</p>
+        <h3 class="plan-name">Kaizen <em>Pro</em></h3>
+        <p class="plan-desc">Para empresas que querem crescer de forma consistente no digital.</p>
+
+        <p class="plan-lbl inc">✦ Inclui</p>
+        <ul class="plan-features">
+          <li><span class="fi">✦</span> 2 visitas presenciais por mês</li>
+          <li><span class="fi">✦</span> Planejamento estratégico</li>
+          <li><span class="fi">✦</span> 12 conteúdos mensais</li>
+          <li><span class="fi">✦</span> Reels com edição profissional</li>
+          <li><span class="fi">✦</span> Bio e destaques otimizados</li>
+          <li><span class="fi">✦</span> Calendário completo</li>
+          <li><span class="fi">✦</span> Relatório mensal simples</li>
+          <li><span class="fi">✦</span> Suporte prioritário</li>
+        </ul>
+
+        <div class="plan-bonus">
+          🎁&nbsp; Landing Page profissional com valor reduzido
+        </div>
+
+        <div class="plan-cta-btn">
+          <a href="https://wa.me/5511XXXXXXXXX?text=Olá,%20tenho%20interesse%20no%20Plano%20Kaizen%20Pro!"
+             target="_blank" rel="noopener">Quero esse plano</a>
+        </div>
+      </div>
+
+      <!-- ── PLANO PREMIUM ── -->
+      <div class="plan-card">
+        <div class="plan-badge">🥇</div>
+        <p class="plan-level">Plano Completo</p>
+        <h3 class="plan-name">Kaizen <em>Premium</em></h3>
+        <p class="plan-desc">Para empresas que querem uma presença digital realmente forte.</p>
+
+        <p class="plan-lbl inc">✦ Inclui</p>
+        <ul class="plan-features">
+          <li><span class="fi">✦</span> Até 4 visitas presenciais por mês</li>
+          <li><span class="fi">✦</span> Planejamento completo</li>
+          <li><span class="fi">✦</span> 20 conteúdos mensais</li>
+          <li><span class="fi">✦</span> Reels avançados</li>
+          <li><span class="fi">✦</span> Edições cinematográficas</li>
+          <li><span class="fi">✦</span> Estratégias de campanhas</li>
+          <li><span class="fi">✦</span> Relatório detalhado</li>
+          <li><span class="fi">✦</span> Consultoria mensal</li>
+          <li><span class="fi">✦</span> Suporte prioritário</li>
+        </ul>
+
+        <div class="plan-bonus">
+          🎁&nbsp; Landing Page profissional inclusa
+        </div>
+
+        <div class="plan-cta-btn">
+          <a href="https://wa.me/5511XXXXXXXXX?text=Olá,%20tenho%20interesse%20no%20Plano%20Kaizen%20Premium!"
+             target="_blank" rel="noopener">Quero esse plano</a>
+        </div>
+      </div>
+
+    </div><!-- /plans-container -->
+
+    <!-- Dots (visible only on tablet/mobile via CSS) -->
+    <div class="carousel-ui">
+      <div class="carousel-dots" id="c-dots" role="tablist" aria-label="Navegação dos planos">
+        <button class="c-dot active" data-i="0" aria-label="Plano Start"   role="tab"></button>
+        <button class="c-dot"        data-i="1" aria-label="Plano Pro"     role="tab"></button>
+        <button class="c-dot"        data-i="2" aria-label="Plano Premium" role="tab"></button>
+      </div>
+    </div>
+
+  </div><!-- /wrap -->
+</section>
+
+<!-- ======================================================
+     CTA
+======================================================= -->
+<section id="cta">
+  <div class="wrap">
+    <div class="cta-inner reveal">
+      <div class="eyebrow" style="margin:0 auto 20px; display:table">Vamos trabalhar juntos?</div>
+      <h2 class="sec-title">Pronto para <span class="ac">transformar</span><br>sua presença digital?</h2>
+      <p class="sec-sub">Entre em contato e receba um orçamento personalizado para o seu negócio. Sem enrolação.</p>
+      <div class="cta-btns">
+
+        <!-- ► WhatsApp ◄ -->
+        <a href="https://wa.me/5511XXXXXXXXX" target="_blank" rel="noopener" class="btn-wa">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Falar no WhatsApp
+        </a>
+
+        <!-- ► Instagram ◄ -->
+        <a href="https://instagram.com/SEUINSTAGRAM" target="_blank" rel="noopener" class="btn-ig">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+          Ver Instagram
+        </a>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ======================================================
+     FOOTER
+======================================================= -->
+<footer>
+  <div class="footer-inner">
+    <span class="footer-copy">© 2025 Kaizen S.R — Todos os direitos reservados.</span>
+    <div class="footer-links">
+      <a href="#portfolio">Portfólio</a>
+      <a href="#plans">Planos</a>
+      <a href="https://wa.me/5511XXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ======================================================
+     FLOATING BUTTONS
+======================================================= -->
+<div class="fab-group" aria-label="Contatos rápidos">
+
+  <!-- ► WhatsApp ◄ -->
+  <a href="https://wa.me/5511XXXXXXXXX" target="_blank" rel="noopener"
+     class="fab fab-wa" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- ► Instagram ◄ -->
+  <a href="https://instagram.com/SEUINSTAGRAM" target="_blank" rel="noopener"
+     class="fab fab-ig" aria-label="Ver Instagram">
+    <svg viewBox="0 0 24 24">
+      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+    </svg>
+  </a>
+
+</div>
+
+<!-- ======================================================
+     JAVASCRIPT
+======================================================= -->
+    <script src="./script.js"></script>
+</body>
+</html>
